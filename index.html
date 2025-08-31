@@ -136,93 +136,70 @@
 </section>
 
 
-    <!-- Features Section -->
-    <section class="py-20 bg-gray-50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">????</h2>
-                <p class="text-xl text-gray-600">membuat layanan Saya berbeda</p>
-            </div>
+     <!-- Pricing Section -->
+<section id="pricing" class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16">
+      <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Paket Harga</h2>
+      <p class="text-xl text-gray-600">Pilihan paket sesuai kebutuhan dan budget Anda</p>
+    </div>
 
-            <div class="grid md:grid-cols-3 gap-8">
-                <div class="text-center">
-                    <div class="w-20 h-20 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-6">
-                        <i class="fas fa-rocket text-purple-600 text-3xl"></i>
-                    </div>
-                    <h3 class="text-xl font-semibold mb-3">Proses Cepat</h3>
-                    <p class="text-gray-600">Pengerjaan efisien dengan hasil maksimal dalam waktu singkat</p>
-                </div>
+    <div class="grid md:grid-cols-3 gap-8">
+      <!-- Paket Dasar -->
+      <div class="pricing-card bg-white rounded-xl p-8 shadow-lg border border-purple-200 text-center">
+        <h3 class="text-2xl font-bold text-gray-800 mb-4">Paket Dasar</h3>
+        <div class="text-4xl font-bold text-purple-600 mb-6">Rp 299K</div>
+        <ul class="space-y-3 mb-8">
+          <li>Undangan Digital Basic</li>
+          <li>1 Revisi Desain</li>
+          <li>Hosting 1 Bulan</li>
+          <li>Support Email</li>
+        </ul>
+        <button class="choose-package w-full bg-purple-600 text-white py-3 rounded-lg font-semibold hover:bg-purple-700 transition">Pilih Paket</button>
+      </div>
 
-                <div class="text-center">
-                    <div class="w-20 h-20 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-6">
-                        <i class="fas fa-paint-brush text-blue-600 text-3xl"></i>
-                    </div>
-                    <h3 class="text-xl font-semibold mb-3">Desain Eksklusif</h3>
-                    <p class="text-gray-600">Setiap project dibuat unik dan sesuai dengan kebutuhan klien</p>
-                </div>
+      <!-- Paket Professional -->
+      <div class="pricing-card bg-purple-600 text-white rounded-xl p-8 shadow-lg transform scale-105 relative">
+        <div class="absolute top-0 right-0 bg-yellow-400 text-purple-800 px-4 py-1 rounded-bl-lg font-semibold">Populer</div>
+        <h3 class="text-2xl font-bold mb-4">Paket Professional</h3>
+        <div class="text-4xl font-bold mb-6">Rp 799K</div>
+        <ul class="space-y-3 mb-8">
+          <li>Undangan Premium</li>
+          <li>3 Revisi Desain</li>
+          <li>Hosting 6 Bulan</li>
+          <li>Support 24/7</li>
+          <li>Domain .com Gratis</li>
+        </ul>
+        <button class="choose-package w-full bg-white text-purple-600 py-3 rounded-lg font-semibold hover:bg-gray-100 transition">Pilih Paket</button>
+      </div>
 
-                <div class="text-center">
-                    <div class="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-6">
-                        <i class="fas fa-headset text-green-600 text-3xl"></i>
-                    </div>
-                    <h3 class="text-xl font-semibold mb-3">Support 24/7</h3>
-                    <p class="text-gray-600">Bantuan teknis dan konsultasi tersedia setiap saat</p>
-                </div>
-            </div>
-        </div>
-    </section>
+      <!-- Paket Enterprise -->
+      <div class="pricing-card bg-white rounded-xl p-8 shadow-lg border border-purple-200 text-center">
+        <h3 class="text-2xl font-bold text-gray-800 mb-4">Paket Enterprise</h3>
+        <div class="text-4xl font-bold text-purple-600 mb-6">Rp 1.499K</div>
+        <ul class="space-y-3 mb-8">
+          <li>Semua Fitur Professional</li>
+          <li>Unlimited Revisi</li>
+          <li>Hosting 1 Tahun</li>
+          <li>Priority Support</li>
+          <li>SEO Optimization</li>
+          <li>Maintenance</li>
+        </ul>
+        <button class="choose-package w-full bg-purple-600 text-white py-3 rounded-lg font-semibold hover:bg-purple-700 transition">Pilih Paket</button>
+      </div>
+    </div>
+  </div>
+</section>
 
-    <!-- Pricing Section -->
-    <section id="pricing" class="py-20 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Paket Harga</h2>
-                <p class="text-xl text-gray-600">Pilihan paket sesuai kebutuhan dan budget Anda</p>
-            </div>
+<script>
+  // Tambahkan alert ketika tombol dipilih
+  document.querySelectorAll(".choose-package").forEach(button => {
+    button.addEventListener("click", () => {
+      alert("⚡ Fitur masih dalam tahap pengembangan, silakan tunggu update berikutnya!");
+    });
+  });
+</script>
 
-            <div class="grid md:grid-cols-3 gap-8">
-                <div class="pricing-card bg-white rounded-xl p-8 shadow-lg border border-purple-200 text-center">
-                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Paket Dasar</h3>
-                    <div class="text-4xl font-bold text-purple-600 mb-6">Rp 299K</div>
-                    <ul class="space-y-3 mb-8">
-                        <li>Undangan Digital Basic</li>
-                        <li>1 Revisi Desain</li>
-                        <li>Hosting 1 Bulan</li>
-                        <li>Support Email</li>
-                    </ul>
-                    <button class="w-full bg-purple-600 text-white py-3 rounded-lg font-semibold hover:bg-purple-700 transition">Pilih Paket</button>
-                </div>
-
-                <div class="pricing-card bg-purple-600 text-white rounded-xl p-8 shadow-lg transform scale-105 relative">
-                    <div class="absolute top-0 right-0 bg-yellow-400 text-purple-800 px-4 py-1 rounded-bl-lg font-semibold">Populer</div>
-                    <h3 class="text-2xl font-bold mb-4">Paket Professional</h3>
-                    <div class="text-4xl font-bold mb-6">Rp 799K</div>
-                    <ul class="space-y-3 mb-8">
-                        <li>Undangan Premium</li>
-                        <li>3 Revisi Desain</li>
-                        <li>Hosting 6 Bulan</li>
-                        <li>Support 24/7</li>
-                        <li>Domain .com Gratis</li>
-                    </ul>
-                    <button class="w-full bg-white text-purple-600 py-3 rounded-lg font-semibold hover:bg-gray-100 transition">Pilih Paket</button>
-                </div>
-
-                <div class="pricing-card bg-white rounded-xl p-8 shadow-lg border border-purple-200 text-center">
-                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Paket Enterprise</h3>
-                    <div class="text-4xl font-bold text-purple-600 mb-6">Rp 1.499K</div>
-                    <ul class="space-y-3 mb-8">
-                        <li>Semua Fitur Professional</li>
-                        <li>Unlimited Revisi</li>
-                        <li>Hosting 1 Tahun</li>
-                        <li>Priority Support</li>
-                        <li>SEO Optimization</li>
-                        <li>Maintenance</li>
-                    </ul>
-                    <button class="w-full bg-purple-600 text-white py-3 rounded-lg font-semibold hover:bg-purple-700 transition">Pilih Paket</button>
-                </div>
-            </div>
-        </div>
-    </section>
 
     <!-- Contact Section -->
     <section id="contact" class="py-20 bg-gray-900 text-white">
@@ -324,4 +301,5 @@
         });
     });
 </script>
+
 
