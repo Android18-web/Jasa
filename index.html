@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kreatif Digital - Solusi Digital untuk Kebutuhan Anda</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        .hero-gradient {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .pricing-card {
+            transition: all 0.3s ease;
+        }
+        .pricing-card:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="text-2xl font-bold text-purple-600">Kreatif<span class="text-gray-800">Digital</span></div>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-gray-700 hover:text-purple-600 transition">Beranda</a>
+                    <a href="#services" class="text-gray-700 hover:text-purple-600 transition">Layanan</a>
+                    <a href="#pricing" class="text-gray-700 hover:text-purple-600 transition">Harga</a>
+                    <a href="#contact" class="text-gray-700 hover:text-purple-600 transition">Kontak</a>
+                </div>
+                <div class="flex items-center md:hidden">
+                    <button class="text-gray-700">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-gradient text-white pt-20 pb-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h1 class="text-4xl md:text-5xl font-bold mb-6">Transformasi Digital untuk Momen Spesial Anda</h1>
+                    <p class="text-xl mb-8 opacity-90">Saya menyediakan solusi digital kreatif untuk berbagai kebutuhan, dari undangan pernikahan hingga website portofolio </p>
+                    <div class="flex space-x-4">
+                        <a href="#services" class="bg-white text-purple-600 px-6 py-3 rounded-lg font-semibold hover:bg-gray-100 transition">Lihat Layanan</a>
+                        <a href="#contact" class="border-2 border-white text-white px-6 py-3 rounded-lg font-semibold hover:bg-white hover:text-purple-600 transition">Konsultasi Gratis</a>
+                    </div>
+                </div>
+                <div class="relative">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/9d0ff4d7-8adc-4e3d-9c30-677843a6de4f.png" alt="Modern digital design workspace showing multiple devices displaying beautiful wedding invitations and portfolio websites" class="rounded-xl shadow-2xl" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+  <!-- Services Section -->
+<section id="services" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Layanan Saya</h2>
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto">Saya menawarkan berbagai layanan digital untuk memenuhi kebutuhan Anda</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+            <!-- Undangan Pernikahan Digital -->
+            <a href="https://link-undangan-digital.com" target="_blank" class="block cursor-pointer">
+                <div class="service-card bg-white rounded-xl p-6 shadow-lg border border-gray-100 transition-all duration-300 hover:shadow-2xl">
+                    <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i class="fas fa-ring text-purple-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-3 text-center">Undangan Pernikahan Digital</h3>
+                    <p class="text-gray-600 text-center">Undangan elegan dan interaktif yang dapat disesuaikan dengan tema pernikahan Anda</p>
+                    <div class="mt-4 text-center">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/7fcda97a-9f59-4db1-b8c7-9721f8810f28.png" alt="Undangan Digital" class="rounded-lg mx-auto" />
+                    </div>
+                </div>
+            </a>
+
+            <!-- Aplikasi Digital -->
+            <a href="https://link-website-aplikasi.com" target="_blank" class="block cursor-pointer">
+                <div class="service-card bg-white rounded-xl p-6 shadow-lg border border-gray-100 transition-all duration-300 hover:shadow-2xl">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i class="fas fa-mobile-alt text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-3 text-center">Aplikasi Digital</h3>
+                    <p class="text-gray-600 text-center">Pengembangan aplikasi mobile dan web yang inovatif dan user-friendly</p>
+                    <div class="mt-4 text-center">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/2453e536-b5b4-4018-b878-95872501016f.png" alt="Aplikasi Digital" class="rounded-lg mx-auto" />
+                    </div>
+                </div>
+            </a>
+
+            <!-- Produk Digital -->
+            <a href="https://lynk.id/simbolon007" target="_blank" class="block cursor-pointer">
+                <div class="service-card bg-white rounded-xl p-6 shadow-lg border border-gray-100 transition-all duration-300 hover:shadow-2xl">
+                    <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i class="fas fa-download text-green-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-3 text-center">Produk Digital</h3>
+                    <p class="text-gray-600 text-center">Berbagai produk digital seperti template, ebook, dan aset kreatif lainnya</p>
+                    <div class="mt-4 text-center">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/6955607b-3b1b-450f-91d8-97a2f1a82f53.png" alt="Produk Digital" class="rounded-lg mx-auto" />
+                    </div>
+                </div>
+            </a>
+
+            <!-- Website Portofolio -->
+            <a href="https://link-website-portofolio.com" target="_blank" class="block cursor-pointer">
+                <div class="service-card bg-white rounded-xl p-6 shadow-lg border border-gray-100 transition-all duration-300 hover:shadow-2xl">
+                    <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i class="fas fa-briefcase text-orange-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-3 text-center">Website Portofolio</h3>
+                    <p class="text-gray-600 text-center">Website profesional untuk menampilkan karya dan keahlian Anda dengan desain modern</p>
+                    <div class="mt-4 text-center">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/785077db-d400-4d56-9dfe-12d737b1d996.png" alt="Website Portofolio" class="rounded-lg mx-auto" />
+                    </div>
+                </div>
+            </a>
+
+        </div>
+    </div>
+</section>
+
+
+    <!-- Features Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">????</h2>
+                <p class="text-xl text-gray-600">membuat layanan Saya berbeda</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-rocket text-purple-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Proses Cepat</h3>
+                    <p class="text-gray-600">Pengerjaan efisien dengan hasil maksimal dalam waktu singkat</p>
+                </div>
+
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-paint-brush text-blue-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Desain Eksklusif</h3>
+                    <p class="text-gray-600">Setiap project dibuat unik dan sesuai dengan kebutuhan klien</p>
+                </div>
+
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-headset text-green-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Support 24/7</h3>
+                    <p class="text-gray-600">Bantuan teknis dan konsultasi tersedia setiap saat</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Paket Harga</h2>
+                <p class="text-xl text-gray-600">Pilihan paket sesuai kebutuhan dan budget Anda</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="pricing-card bg-white rounded-xl p-8 shadow-lg border border-purple-200 text-center">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Paket Dasar</h3>
+                    <div class="text-4xl font-bold text-purple-600 mb-6">Rp 299K</div>
+                    <ul class="space-y-3 mb-8">
+                        <li>Undangan Digital Basic</li>
+                        <li>1 Revisi Desain</li>
+                        <li>Hosting 1 Bulan</li>
+                        <li>Support Email</li>
+                    </ul>
+                    <button class="w-full bg-purple-600 text-white py-3 rounded-lg font-semibold hover:bg-purple-700 transition">Pilih Paket</button>
+                </div>
+
+                <div class="pricing-card bg-purple-600 text-white rounded-xl p-8 shadow-lg transform scale-105 relative">
+                    <div class="absolute top-0 right-0 bg-yellow-400 text-purple-800 px-4 py-1 rounded-bl-lg font-semibold">Populer</div>
+                    <h3 class="text-2xl font-bold mb-4">Paket Professional</h3>
+                    <div class="text-4xl font-bold mb-6">Rp 799K</div>
+                    <ul class="space-y-3 mb-8">
+                        <li>Undangan Premium</li>
+                        <li>3 Revisi Desain</li>
+                        <li>Hosting 6 Bulan</li>
+                        <li>Support 24/7</li>
+                        <li>Domain .com Gratis</li>
+                    </ul>
+                    <button class="w-full bg-white text-purple-600 py-3 rounded-lg font-semibold hover:bg-gray-100 transition">Pilih Paket</button>
+                </div>
+
+                <div class="pricing-card bg-white rounded-xl p-8 shadow-lg border border-purple-200 text-center">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Paket Enterprise</h3>
+                    <div class="text-4xl font-bold text-purple-600 mb-6">Rp 1.499K</div>
+                    <ul class="space-y-3 mb-8">
+                        <li>Semua Fitur Professional</li>
+                        <li>Unlimited Revisi</li>
+                        <li>Hosting 1 Tahun</li>
+                        <li>Priority Support</li>
+                        <li>SEO Optimization</li>
+                        <li>Maintenance</li>
+                    </ul>
+                    <button class="w-full bg-purple-600 text-white py-3 rounded-lg font-semibold hover:bg-purple-700 transition">Pilih Paket</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">hubungi</h2>
+                <p class="text-xl opacity-80">Siap membantu mewujudkan ide digital Anda</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-2xl font-semibold mb-6">Informasi Kontak</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <i class="fas fa-envelope text-purple-400 text-xl mr-4"></i>
+                            <span>androiiiddd18@gmail.com</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-phone text-purple-400 text-xl mr-4"></i>
+                            <span>+62 813-7566-0995</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-map-marker-alt text-purple-400 text-xl mr-4"></i>
+                            <span>Sibolga, Sumatera utara</span>
+                        </div>
+                    </div>
+                </div>
+
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+<footer class="bg-gray-800 text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid md:grid-cols-4 gap-8">
+            <!-- Brand -->
+            <div>
+                <div class="text-2xl font-bold text-purple-400 mb-4">Kreatif<span class="text-white">Digital</span></div>
+                <p class="text-gray-400">Menyediakan solusi digital kreatif untuk berbagai kebutuhan modern dengan kualitas terbaik.</p>
+            </div>
+            
+            <!-- Layanan -->
+            <div>
+                <h4 class="text-lg font-semibold mb-4">Layanan</h4>
+                <ul class="space-y-2 text-gray-400">
+                    <li><a href="#services" class="hover:text-purple-400 transition">Undangan Pernikahan</a></li>
+                    <li><a href="#services" class="hover:text-purple-400 transition">Aplikasi Digital</a></li>
+                    <li><a href="#services" class="hover:text-purple-400 transition">Produk Digital</a></li>
+                    <li><a href="#services" class="hover:text-purple-400 transition">Website Portofolio</a></li>
+                </ul>
+            </div>
+            
+            <!-- Tautan -->
+            <div>
+                <h4 class="text-lg font-semibold mb-4">Tautan</h4>
+                <ul class="space-y-2 text-gray-400">
+                    <li><a href="#home" class="hover:text-purple-400 transition">Tentang</a></li>
+                    <li><a href="#services" class="hover:text-purple-400 transition">Portofolio</a></li>
+                    <li><a href="#services" class="hover:text-purple-400 transition">Blog</a></li>
+                    <li><a href="#contact" class="hover:text-purple-400 transition">Kebijakan Privasi</a></li>
+                </ul>
+            </div>
+            
+            <!-- Sosial Media -->
+            <div>
+                <h4 class="text-lg font-semibold mb-4">Ikuti Saya</h4>
+                <div class="flex space-x-4">
+                    <a href="https://instagram.com/username" target="_blank" class="w-10 h-10 bg-gray-700 rounded-full flex items-center justify-center hover:bg-purple-600 transition">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://facebook.com/username" target="_blank" class="w-10 h-10 bg-gray-700 rounded-full flex items-center justify-center hover:bg-purple-600 transition">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://wa.me/6281375660995" target="_blank" class="w-10 h-10 bg-gray-700 rounded-full flex items-center justify-center hover:bg-purple-600 transition">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Copyright -->
+        <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+            <p>© 2024 Kreatif Digital. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+
+<script>
+    // Smooth scrolling hanya untuk link dengan target ID yang valid
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                e.preventDefault();
+                target.scrollIntoView({ behavior: 'smooth' });
+            }
+        });
+    });
+</script>
